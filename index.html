@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Weather dashboard</h1>
+    <p class="sub">Search for a city to see today's weather and the next five days.</p>
+
+    <form id="form" novalidate>
+      <input type="text" id="city" placeholder="Try Pune, Chennai or London" aria-label="City name" autocomplete="off">
+      <button type="submit" id="search">Search</button>
+    </form>
+
+    <p id="status" role="status" aria-live="polite">Type a city name and press Search.</p>
+
+    <section id="current" class="current" hidden aria-label="Current weather"></section>
+
+    <section id="forecast" class="forecast" hidden aria-label="Five day forecast"></section>
+  </main>
+</body>
+</html>
